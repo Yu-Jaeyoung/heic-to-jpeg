@@ -1,0 +1,10 @@
+#!/usr/bin/env zsh
+set -euo pipefail
+
+SCRIPT_DIR="${0:A:h}"
+
+if (($# == 0)); then
+  exec "$SCRIPT_DIR/scripts/heic-to-jpeg.zsh" "$HOME/Downloads"
+fi
+
+exec "$SCRIPT_DIR/scripts/heic-to-jpeg.zsh" "$@"
